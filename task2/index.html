@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News homepage | Frontend Mentor</title>
+  <link rel="icon" href="images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="News homepage">
+        <img src="images/logo.svg" alt="News logo">
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link">Home</a></li>
+          <li><a href="#" class="nav-link">New</a></li>
+          <li><a href="#" class="nav-link">Popular</a></li>
+          <li><a href="#" class="nav-link">Trending</a></li>
+          <li><a href="#" class="nav-link">Categories</a></li>
+        </ul>
+      </nav>
+
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <div class="mobile-menu-inner">
+          <button class="menu-close" aria-label="Close menu">
+            <img src="images/icon-menu-close.svg" alt="Close menu">
+          </button>
+          <ul class="mobile-nav-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">New</a></li>
+            <li><a href="#">Popular</a></li>
+            <li><a href="#">Trending</a></li>
+            <li><a href="#">Categories</a></li>
+          </ul>
+        </div>
+      </div>
+  </header>
+
+  <main class="container main-grid">
+    <img src="images/image-web-3-desktop.jpg" alt="Illustration representing Web 3.0">
+
+    <div class="hero-content">
+      <span class="kicker">New</span>
+      <h1>The Bright Future of Web 3.0?</h1>
+      <p>
+        We dive into the next evolution of the web that claims to put the power of the platforms back
+        into the hands of the people. But is it really fulfilling its promise?
+      </p>
+      <a class="read-more" href="#">Read more</a>
+    </div>
+
+    <div class="news-list">
+      <h2>New</h2>
+      <ul>
+        <li class="news-item">
+          <h3><a href="#">Hydrogen VS Electric Cars</a></h3>
+          <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+        </li>
+        <li class="news-item">
+          <h3><a href="#">The Downsides of AI Artistry</a></h3>
+          <p>What are the possible adverse effects of on-demand AI image generation?</p>
+        </li>
+        <li class="news-item">
+          <h3><a href="#">Is VC Funding Drying Up?</a></h3>
+          <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+        </li>
+      </ul>
+    </div>
+
+    <div class="popular-list">
+      <ol>
+        <li>
+          <img class="card-img" src="./images/image-retro-pcs.jpg" alt="">
+          <div>
+            <span class="rank">01</span>
+            <h4><a href="#">Reviving Retro PCs</a></h4>
+            <p>What happens when old PCs are given modern upgrades?</p>
+          </div>
+        </li>
+        <li>
+          <img class="card-img" src="./images/image-top-laptops.jpg" alt="">
+          <div>
+            <span class="rank">02</span>
+            <h4><a href="#">Top 10 Laptops of 2022</a></h4>
+            <p>Our best picks for various needs and budgets.</p>
+          </div>
+        </li>
+        <li>
+          <img class="card-img" src="./images/image-gaming-growth.jpg" alt="">
+          <div>
+            <span class="rank">03</span>
+            <h4><a href="#">The Growth of Gaming</a></h4>
+            <p>How the pandemic has sparked fresh opportunities.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </main>
+</body>
+
+</html>

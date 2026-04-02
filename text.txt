@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="box bir"></div>
+    <div class="box ikki"></div>
+    <div class="box uch"></div>
+    <div class="box tort"></div>
+    <div class="box besh"></div>
+    <div class="box olti"></div>
+    <div class="box yetti"></div>
+    <div class="box sakkiz"></div>  
+</div>
+</body>
+</html>
+
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 430px);
+    grid-template-rows: repeat(3, 290px);
+    gap: 40px;
+}
+.box{
+    border: 2px solid black;
+}
+
+.bir{
+    height: 150%;
+}
+
+.tort{
+    position: relative;
+    top:150px;
+    height: 150%;
+    background-color: rgb(14, 138, 117);
+}
+
+.bir{
+    background-color: red;
+}
+
+.ikki{
+    background-color: rgb(255, 255, 0);
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
+.uch{
+    background-color: rgb(14, 12, 136);
+    grid-column-start: 4;
+    grid-column-end: 5;
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+
+.yetti{
+    background-color: rgb(255, 0, 255);
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+}
+
+.sakkiz{
+    background-color: rgb(0, 255, 255);
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
